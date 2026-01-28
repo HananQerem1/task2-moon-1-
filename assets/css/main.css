@@ -1,0 +1,22 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ul{
+    display: flex;
+    flex-wrap: wrap;
+    list-style-type: none;
+}
+.header{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 232.5px;
+    padding: 0px 165px;
+}
+.links ul{
+    gap:60px;
+}
+.icons ul{
+    gap: 28px;
+}
