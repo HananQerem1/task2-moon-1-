@@ -8,15 +8,31 @@ ul{
     flex-wrap: wrap;
     list-style-type: none;
 }
+img{
+    width: 100%;
+}
 .header{
     display: flex;
     flex-wrap: wrap;
     gap: 232.5px;
-    padding: 0px 165px;
+    padding: 21.84px 165px;
 }
 .links ul{
     gap:60px;
 }
 .icons ul{
     gap: 28px;
+}
+.categories{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding: 80px 165px;
+    text-align: center;
+}
+.category-item{
+    width: calc((100% - 90px) / 4);
+}
+.category-item h2{
+    margin-top: 23px;
 }
